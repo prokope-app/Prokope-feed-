@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "posts": [
+  {
+   "id": 4,
+   "date": "2026-12-20",
+   "tag": "patch",
+   "title": "Version 1.1: Mehr Ordnung",
+   "titleEn": "Version 1.1: More order",
+   "text": "Neu: Mehrfachfilter beim Entdecken, Werke als dritte Ansicht in den Notizen und eine größere Zitatbibliothek.\nVerbessert: Die Filter zeigen zuerst, was dir am besten gefällt.\n(Beispieltext)",
+   "textEn": "New: multi-select filters in Discover, works as a third view in your notes and a larger quote library.\nImproved: filters show what you like best first.\n(sample text)"
+  },
+  {
+   "id": 3,
+   "date": "2026-12-14",
+   "tag": "news",
+   "title": "Die Bibliothek wächst",
+   "titleEn": "The library is growing",
+   "text": "Über 250 Zitate von Epiktet, Marc Aurel, Seneca und weiteren Denkern sind dazugekommen, ohne dass du ein Update brauchst. (Beispieltext)",
+   "textEn": "Over 250 quotes from Epictetus, Marcus Aurelius, Seneca and other thinkers have been added, no update needed. (sample text)"
+  },
+  {
+   "id": 2,
+   "date": "2026-12-10",
+   "tag": "news",
+   "title": "Zitat der Woche",
+   "titleEn": "Quote of the week",
+   "text": "Das Zitat der Woche wechselt jetzt, ohne dass du die App aktualisieren musst. Schau montags vorbei. (Beispieltext)",
+   "textEn": "The quote of the week now changes without an app update. Check in on Mondays. (sample text)"
+  },
+  {
+   "id": 1,
+   "date": "2026-12-08",
+   "tag": "intro",
+   "title": "Willkommen bei Prokopē",
+   "titleEn": "Welcome to Prokopē",
+   "text": "Prokopē begleitet dich Schritt für Schritt: ein Zitat, ein Gedanke, eine Notiz. Hier erfährst du, was es Neues gibt. (Beispieltext)",
+   "textEn": "Prokopē accompanies you step by step: one quote, one thought, one note. Here you’ll find what’s new. (sample text)"
+  }
+ ]
+}
