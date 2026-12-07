@@ -1,1 +1,25 @@
-
+{
+  "version": 1,
+  "weeks": [
+    {
+      "start": "2026-12-07",
+      "id": 1001,
+      "text": "Nicht die Dinge selbst beunruhigen die Menschen, sondern ihre Urteile über die Dinge.",
+      "textEn": "It is not things themselves that disturb people, but their judgments about things.",
+      "author": "Epiktet",
+      "source": "Handbüchlein der Moral, 5",
+      "sourceEn": "Enchiridion, 5",
+      "category": "Stoizismus"
+    },
+    {
+      "start": "2026-12-14",
+      "id": 1002,
+      "text": "Wir haben nicht wenig Zeit, aber wir vergeuden viel davon.",
+      "textEn": "It is not that we have a short time to live, but that we waste so much of it.",
+      "author": "Seneca",
+      "source": "Über die Kürze des Lebens, 1",
+      "sourceEn": "On the Shortness of Life, 1",
+      "category": "Stoizismus"
+    }
+  ]
+}
